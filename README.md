@@ -2,7 +2,7 @@
 
 L'installateur Windows de [Zigo](https://zigo.mathieu-combalbert.fr), des mini-jeux entre amis sur trois îles : 15 jeux, jusqu'à 10 joueurs, sans compte.
 
-**[Télécharger la dernière version](https://github.com/Wolfree99/zigo-pc/releases/latest/download/Zigo-Installation.exe)** (Windows 10 ou 11, environ 100 Mo)
+**[Télécharger la dernière version](https://github.com/Wolfree99/zigo-pc/raw/main/Zigo-Installation.exe)** (Windows 10 ou 11, environ 100 Mo)
 
 L'installateur n'est pas signé. Si Windows affiche un avertissement, clique sur « Informations complémentaires », puis « Exécuter quand même ».
 
